@@ -1,0 +1,30 @@
+# Deployed to cwdio/scoop-bucket as .github/workflows/excavator.yml by bootstrap-channels.yml.
+#
+# It lives here, as a file, rather than being written inline by that workflow: its body contains
+# `${{ secrets.GITHUB_TOKEN }}`, which the OUTER workflow would interpolate away before it ever reached the
+# bucket. Keeping it as an artefact also makes it reviewable and version-controlled like anything else.
+#
+# Excavator is Scoop's own updater. It reads the `checkver`/`autoupdate` block in bucket/cwdio.json, follows
+# the GitHub releases, pulls the new hash straight from SHA256SUMS.txt, and commits the bumped manifest — so
+# once this is in place the Scoop channel needs no credential and no human, per release, forever.
+#
+# GITHUB_TOKEN here is the BUCKET repo's own built-in token, not anything of ours. It needs
+# Settings > Actions > General > Workflow permissions = "Read and write" to be able to commit.
+name: Excavator
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  excavate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ScoopInstaller/GithubActions@2.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
