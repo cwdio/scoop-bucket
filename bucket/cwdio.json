@@ -1,28 +1,33 @@
 {
-  "version": "0.1.4",
-  "description": "Cwdio File Manager — a keyboard-first, dual-pane professional file manager with embedded terminals, an operation queue, and a plugin platform.",
-  "homepage": "https://cwdio.com",
-  "license": "Proprietary",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/cwdio/cwdio/releases/download/v0.1.4/cwdio-0.1.4-win32-x64-portable.zip",
-      "hash": "21b1c9fee6573a0a5d79b1fa46f713150aad070a91067e20fabb5ea933cffabc",
-      "extract_dir": "Cwdio File Manager-win32-x64"
-    }
-  },
-  "bin": "cwdio.exe",
-  "shortcuts": [["cwdio.exe", "Cwdio File Manager"]],
-  "checkver": {
-    "github": "https://github.com/cwdio/cwdio"
-  },
-  "autoupdate": {
+    "version": "0.1.5",
+    "description": "Cwdio File Manager — a keyboard-first, dual-pane professional file manager with embedded terminals, an operation queue, and a plugin platform.",
+    "homepage": "https://cwdio.com",
+    "license": "Proprietary",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/cwdio/cwdio/releases/download/v$version/cwdio-$version-win32-x64-portable.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/cwdio/cwdio/releases/download/v0.1.5/cwdio-0.1.5-win32-x64-portable.zip",
+            "hash": "5bbef229508985a425917d175e5a34ab087d4bd6a030198d1b7d9087c477eb8f",
+            "extract_dir": "Cwdio File Manager-win32-x64"
+        }
     },
-    "hash": {
-      "url": "https://github.com/cwdio/cwdio/releases/download/v$version/SHA256SUMS.txt"
+    "bin": "cwdio.exe",
+    "shortcuts": [
+        [
+            "cwdio.exe",
+            "Cwdio File Manager"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/cwdio/cwdio"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/cwdio/cwdio/releases/download/v$version/cwdio-$version-win32-x64-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/cwdio/cwdio/releases/download/v$version/SHA256SUMS.txt"
+        }
     }
-  }
 }
