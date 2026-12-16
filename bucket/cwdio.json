@@ -1,12 +1,12 @@
 {
-    "version": "0.1.9",
+    "version": "0.1.10",
     "description": "Cwdio File Manager — a keyboard-first, dual-pane professional file manager with embedded terminals, an operation queue, and a plugin platform.",
     "homepage": "https://cwdio.com",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cwdio/cwdio/releases/download/v0.1.9/cwdio-0.1.9-win32-x64-portable.zip",
-            "hash": "53b7fa90f02cf86aab685e97f2149f32bcde0af59db0104298d9f2372df6afb5",
+            "url": "https://github.com/cwdio/cwdio/releases/download/v0.1.10/cwdio-0.1.10-win32-x64-portable.zip",
+            "hash": "e29d4c91c8b9349eed1ad1a4c3452324a399a4934cede36c3b32be6c254bd3ec",
             "extract_dir": "Cwdio File Manager-win32-x64"
         }
     },
